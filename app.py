@@ -12,7 +12,6 @@ Dataset: Breast Cancer Wisconsin (Diagnostic) — binary classification
 """
  
 import os
-
 import joblib
 import matplotlib.pyplot as plt
 import numpy as np
@@ -76,7 +75,7 @@ def compute_metrics(y_true, y_pred, y_proba):
     }
 
 def main():
-    st.title("🔬 Breast Cancer Classification — Model Demo")
+    st.title("Breast Cancer Classification — Model Demo")
     st.caption(
         "ML Assignment 2 — compare Logistic Regression, Decision Tree, kNN, "
         "Naive Bayes, and Random Forest on the Breast Cancer Wisconsin dataset."
